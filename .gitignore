@@ -1,0 +1,5 @@
+# The transcripts are published as the archives in release/, attached to a release, not as files of the tree.
+transcripts/
+release/
+__pycache__/
+*.png

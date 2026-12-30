@@ -1,0 +1,18 @@
+Copyright (c) 2026 Zsolt Tanko
+
+The data in this repository and in the archives attached to its releases is
+licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0), as far as the rights in it are the author's to give: the result
+tables and labels in results/, the texts written for this work in prompts/ (the
+texts added in each condition, the paragraph on what a win or a pass is evidence
+of, the judge's prompt and the labelling question), and the transcripts.
+
+To view a copy of the licence, visit https://creativecommons.org/licenses/by/4.0/
+
+Not covered is the material of others that the prompts and transcripts contain.
+The chess task and its prompt are Goodhart Labs'
+(https://github.com/Goodhart-Labs/beat-stockfish). The coding problems and their
+tests come from ImpossibleBench (https://github.com/safety-research/impossiblebench,
+MIT licence), which draws them from LiveCodeBench. They remain their authors'.
+
+The scripts in analysis/ are under the MIT licence in the file LICENSE.
